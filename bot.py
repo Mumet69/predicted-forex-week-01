@@ -276,7 +276,7 @@ class Bot:
     def place(self, symbol, side, qty):
         """One tagged market order; slices down on volume caps/conflicts."""
         attempts = 0
-        tif = "ioc"
+        tif = "gtc"
         while attempts < 5 and qty > 0:
             attempts += 1
             payload = {"client_order_id": self.next_id(), "symbol": symbol,
@@ -296,7 +296,7 @@ class Bot:
                 body = exc.body or ""
                 log("order_error", symbol=symbol, side=side, qty=payload["qty"],
                     status=exc.status, body=body[:240])
-                if exc.status == 422 and "time_in_force" in body and tif:
+                if exc.status in (400, 422) and "time_in_force" in body and tif:
                     tif = "gtc" if tif == "ioc" else None
                     continue
                 cap = parse_cap(body)
