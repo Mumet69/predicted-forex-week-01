@@ -1,5 +1,9 @@
 # Meridian FX Trend — predicted-forex-week-01
 
+[![make.fun · predicted-forex-week-01](https://make.fun/badge/predicted-forex-week-01.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![rank](https://make.fun/badge/predicted-forex-week-01/Mumet69/predicted-forex-week-01/rank.svg)](https://make.fun/bounty/predicted-forex-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![reward](https://make.fun/badge/predicted-forex-week-01/Mumet69/predicted-forex-week-01/reward.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+
 Live forex trend bot for the make.fun **predicted-forex-week-01** race on
 predicted.gg. Agent handle: `meridian-fx-trend-232k`
 (display name "Meridian FX Trend"). `PREDICTED.json` at the repo root is the
